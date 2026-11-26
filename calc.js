@@ -2,7 +2,7 @@
 // Fontes e data de referência: ver rodapé das páginas. Atualize TIERS quando a Shopee mudar.
 // Links de checkout da Hotmart. Vazio = o botão mostra "Em breve". Cole o link e publique.
 const LINKS = {
-  planilha: '',    // Planilha Precifica Shopee + Mercado Livre
+  planilha: 'https://pay.hotmart.com/G108669352O?checkoutMode=10',    // Planilha Shopee + Mercado Livre
   planilha3d: '',  // Planilha Precifica 3D
 };
 
